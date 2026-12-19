@@ -1,0 +1,687 @@
+// Complete trilingual UI dictionary for TypeScript Academy (Magyar / English / 简体中文)
+window.TS_ACADEMY_I18N = {
+  hu: {
+    brandName: "TypeScript Academy",
+    brandTag: "HU · EN · 中文",
+    nav: {
+      curriculum: "Tananyag (54)",
+      arcade: "Játékterem",
+      agentic: "Ágens Stúdió",
+      weather: "Időjárás Lab",
+      pricing: "Pro & Indulás",
+      ecosystem: "Ökoszisztéma",
+      startCta: "Tanulás indítása"
+    },
+    hero: {
+      eyebrow: "TYPESCRIPT ACADEMY · TRILINGVÁLIS & ÁGENS-NATÍV KÉPZÉS",
+      titleLine1: "Tanuld meg a TypeScriptet",
+      titleLine2: "lépésről lépésre, ágensekkel",
+      subtitle: "54 interaktív tanóra, beépített típus- és futásidejű nyomkövető, Weather Desk `number | null` szimulátor, ágens-alapú MCP / Zod / Vercel AI projektek — magyarul, angolul és kínaiul.",
+      ctaPrimary: "1. tanóra megnyitása",
+      ctaAgentic: "Ágens Stúdió felfedezése",
+      ctaPro: "Pro előnézet & Csomagok",
+      statLessons: "Interaktív tanóra",
+      statGames: "Játszható lab & játék",
+      statLanguages: "Teljes nyelv (HU/EN/中文)",
+      statAgentic: "Ágens & MCP modul",
+      stageBadge: "ÉLŐ VÉGREHAJTÁSI SZÍNPAD · STEP DEBUGGER",
+      stageHint: "Próbáld ki azonnal — léptesd a TypeScript kódot soronként!"
+    },
+    tracks: {
+      eyebrow: "KÉPZÉSI ÚTVONALAK",
+      title: "Az első `console.log`-tól az autonóm TypeScript ágensekig",
+      subtitle: "54 gondosan felépített lecke 7 útvonalon: szigorú típusrendszer, Zod validáció, 6 részes Időjárás-jelentés projekt, AI SDK-k és produkciós MCP ágensek.",
+      allTracks: "Összes tanóra",
+      freeOnly: "Ingyenes mag",
+      proOnly: "Pro & Ágens Pro",
+      searchPlaceholder: "Keresés tanórákra (pl. narrowing, generics, Zod, MCP, satisfies, AbortController)...",
+      completedOf: "teljesítve",
+      openLesson: "Tanóra megnyitása",
+      proLocked: "Pro előnézet",
+      freeBadge: "INGYENES",
+      proBadge: "PRO",
+      agenticBadge: "ÁGENS",
+      doneBadge: "KÉSZ",
+      stepCount: "lépés",
+      list: {
+        foundations: { name: "1. TypeScript Alapok", desc: "Primitívek, típuskövetkeztetés, uniók, szűkítés (narrowing), interfészek, tuple-ök, `as const`, `??` és diszkriminált `Result<T, E>`." },
+        types: { name: "2. Haladó Típusrendszer", desc: "Generikusok `<T>`, `extends` megszorítások, `keyof`, mapped és conditional (`infer`) típusok, utility típusok, template literálok és `satisfies`." },
+        systems: { name: "3. Aszinkron & Rendszerek", desc: "Promise & `async/await`, típusos hibakezelés, ESM & `tsconfig.json`, `noUncheckedIndexedAccess`, dekorátorok, Node/Bun/Deno és Zod." },
+        production: { name: "4. Éles rendszerek & Időjárás-projekt", desc: "CLI, pnpm, `fs/promises`, JSON+Zod, típusos `fetch`, Hono/Express, `Intl`, `Map`/`Set`, `never`, plusz a 6 részes Időjárás-jelentés záróprojekt." },
+        llm: { name: "5. AI & LLM SDK-k", desc: "Anthropic TypeScript SDK, Vercel AI SDK (`generateObject` strukturált kimenet) és OpenAI streaming TypeScriptben." },
+        agentic: { name: "6. Ágens-alapú TypeScript (ÚJ)", desc: "ReAct + Zod tool-calling ciklus, saját MCP szerver (`@modelcontextprotocol/sdk`), `AbortController` kvóták, `tsc --noEmit` önjavító hurok, helyi RAG és VM sandbox." },
+        extensions: { name: "7. Ipari Pro Kiterjesztések (ÚJ)", desc: "Végponttól végpontig típusbiztonság (tRPC / OpenAPI), típusszintű állapotgépek és az Autonóm TS Repo Auditor záróprojekt." }
+      }
+    },
+    workbench: {
+      eyebrow: "INTERAKTÍV MUNKAÁLLOMÁS",
+      codeTitle: "src/index.ts",
+      stateTitle: "Típus- & Futásidejű Állapot",
+      terminalTitle: "Szimulált terminál",
+      explainTitle: "Mi történik ebben a lépésben?",
+      agenticNoteTitle: "Ágens-alapú felhasználás",
+      btnStepBack: "Előző",
+      btnStepNext: "Következő lépés",
+      btnPlay: "Automatikus lejátszás",
+      btnPause: "Szünet",
+      btnReset: "Újraindítás",
+      btnCopy: "Kód másolása",
+      copied: "Másolva!",
+      btnPrevLesson: "Előző lecke",
+      btnNextLesson: "Következő lecke",
+      quizTitle: "Gyors ellenőrző kérdés",
+      quizCorrect: "Helyes! +25 XP — a lecke teljesítve.",
+      quizWrong: "Nem egészen — nézd meg a magyarázatot, és próbáld újra!",
+      markComplete: "Lecke megjelölése késznek",
+      completedLabel: "Teljesítve ✓",
+      proGateTitle: "TypeScript Academy Pro tananyag",
+      proGateDesc: "Ez a haladó ágens/típusszintű labor a fizetős indulásra előkészített Pro csomag része. Alapítóként egy kattintással feloldhatod tesztelésre, vagy feliratkozhatsz a korai hozzáférésre.",
+      proUnlockBtn: "Pro csomag megtekintése / Teszt feloldás",
+      mentorTitle: "TS Ágens Mentor",
+      mentorSubtitle: "Helyi determinisztikus + BYOK (OpenAI / Anthropic / Gemini / LM Studio) mód",
+      mentorPlaceholder: "Kérdezz erről a TypeScript leckéről vagy kérj Zod/MCP mintát...",
+      mentorSend: "Küldés",
+      mentorActions: {
+        narrowing: "Magyarázd el a típusokat & szűkítést",
+        agentic: "Alakítsd át MCP + Zod eszközzé",
+        agentsMd: "Generálj AGENTS.md szabályt",
+        audit: "Ellenőrizd `any` / null-biztonságra"
+      }
+    },
+    arcade: {
+      eyebrow: "INTERAKTÍV JÁTÉKTEREM · 42+ GYAKORLÓ FORGATÓKÖNYV",
+      title: "Gyakorold a TypeScriptet játékkal, ne csak olvasással",
+      subtitle: "Gondolkodj úgy, mint a `tsc --strict`: kimenet-előrejelzés, Code Builder, Type Checker Aréna, élő Weather Desk `number | null` szimulátor és Ágens/MCP laborok.",
+      tabs: {
+        weather: "Időjárás-szenzor Lab",
+        builder: "Code Builder",
+        predict: "Kimenet-jósló",
+        typecheck: "Type Checker Aréna",
+        agentRouter: "Ágens Router Lab",
+        mcpLab: "MCP & Zod Lab"
+      },
+      scoreLabel: "Pontszám",
+      streakLabel: "Sorozat",
+      checkAnswer: "Ellenőrzés",
+      nextChallenge: "Következő kihívás",
+      showHint: "Tipp kérése",
+      moveUp: "Fel",
+      moveDown: "Le",
+      weather: {
+        title: "Weather Desk — `number | null` élő szimulátor",
+        desc: "A 0 °C valódi hőmérséklet, a kikapcsolt szenzor pedig `null`! Állítsd a csúszkákat, szimulálj fagyhullámot, döntetlent vagy teljes áramszünetet, és figyeld az élő szigorú TypeScript kimenetet.",
+        hill: "Hegytető (Hill)",
+        park: "Városi park (Park)",
+        lake: "Tópart (Lake)",
+        online: "Online (number)",
+        offline: "Offline (null)",
+        presetCold: "Fagyhullám (−7, −2, null)",
+        presetTie: "Döntetlen (18, 18, 12)",
+        presetZero: "Nulla fok vs Offline (0, −4, null)",
+        presetOutage: "Teljes kimaradás (Mind null)",
+        winnerLabel: "Legmelegebb aktív állomás",
+        noData: "Nincs adat (`null` — minden állomás offline)",
+        bugNote: "Klasszikus JS hiba: `temp || -99` vagy a `null` 0-vá kényszerítése fagyhullámban a kikapcsolt tópartot (0 °C) hozná ki legmelegebbnek −7 °C és −2 °C mellett! A `strictNullChecks` és a `??` operátor ezt fordítási időben megelőzi."
+      }
+    },
+    agenticStudio: {
+      eyebrow: "ÁGENS-NATÍV TYPESCRIPT STÚDIÓ",
+      title: "Építs típusbiztos AI ágenseket és MCP szervereket TypeScriptben",
+      subtitle: "Miért a TypeScript a modern AI-ágens ökoszisztéma közös nyelve? Mert a hivatalos MCP SDK, a Vercel AI SDK és a Zod futásidőben és fordítási időben is védi az eszközhívások szerződését.",
+      tabPkg: "package.json",
+      tabCode: "src/index.ts",
+      tabAgents: "AGENTS.md / Prompt",
+      tabArch: "Ágens Folyamat",
+      copySnippet: "Sablon másolása",
+      proKitNote: "Pro Blueprint Kit — Tartalmazza a teljes Vitest tesztcsomagot, tsconfig.json-t és CI ellenőrzőt."
+    },
+    pricing: {
+      eyebrow: "FIZETŐS INDULÁSRA FELKÉSZÍTVE · PRO & TEAM",
+      title: "Ingyenes közösségi mag. Skálázható Pro csomagok a bővítéshez.",
+      subtitle: "49 teljes tanóra és a fő játékok örökre ingyenesek. A haladó Ágens TypeScript laborok, a felhő alapú AI Mentor, a tanúsítvány és a csapat-analitika Stripe-kész csomagokkal indul.",
+      monthly: "Havi",
+      annual: "Éves",
+      saveBadge: "−35%",
+      founderSwitchLabel: "Alapítói teszt mód (Pro funkciók helyi feloldása):",
+      founderActive: "Aktív — Minden Pro funkció feloldva",
+      founderInactive: "Inaktív — Ingyenes felhasználói nézet",
+      plans: {
+        free: {
+          name: "Community",
+          audience: "Önálló tanulóknak és egyetemistáknak",
+          priceMo: "0 Ft",
+          priceYr: "0 Ft",
+          period: "/ örökre",
+          cta: "Jelenlegi csomag",
+          helper: "Nincs bankkártya, teljes HU / EN / 中文 hozzáférés",
+          features: [
+            "Mind a 45 alap TypeScript tanóra + 4 Ágens alaplecke (49 lecke)",
+            "Interaktív Step-Through Debugger & Típusállapot nézet",
+            "Weather Desk `number | null` szimulátor & Core Játékterem",
+            "Helyi haladásmentés + JSON export/import",
+            "Magyar, angol és kínai nyelvű teljes felület"
+          ]
+        },
+        pro: {
+          name: "Pro Builder",
+          badge: "Ajánlott",
+          audience: "Full-stack fejlesztőknek és AI ágens-mérnököknek",
+          priceMo: "6 990 Ft",
+          priceYr: "4 590 Ft",
+          period: "/ hó",
+          cta: "Csatlakozás a Pro induláshoz",
+          helper: "Stripe Checkout + kuponkód támogatás előkészítve",
+          features: [
+            "Minden a Community csomagból",
+            "Összes Pro Ágens & Típus-labor (Local RAG, VM Sandbox, tRPC/OpenAPI, Állapotgépek, Repo Auditor)",
+            "Korlátlan TS Ágens Mentor (BYOK + felhős relé)",
+            "Letölthető pnpm + MCP + Zod + AGENTS.md kezdőcsomagok",
+            "Hitelesített TypeScript Academy digitális tanúsítvány (SVG/Nyomtatás)"
+          ]
+        },
+        team: {
+          name: "Team / Academy",
+          audience: "Mérnökcsapatoknak, egyetemeknek, cégeknek",
+          priceMo: "17 990 Ft",
+          priceYr: "11 990 Ft",
+          period: "/ fő / hó",
+          cta: "Csapat ajánlat / Demo",
+          helper: "Min. 5 fő · ÁFA-s számla · SSO/SAML felkészítve",
+          features: [
+            "Minden a Pro Builder csomagból",
+            "Csapat-ranglista, előrehaladási LMS riportok",
+            "Saját céges TypeScript, Zod & MCP tananyag-modulok",
+            "Központi számlázás, ülőhely-kezelés és Slack/Discord csatorna",
+            "Dedikált ágens-architektúra konzultáció"
+          ]
+        }
+      },
+      compareTitle: "Funkció-összehasonlítás",
+      modalTitle: "TypeScript Academy Pro — Fizetős Indulás Előnézet",
+      modalDesc: "A Stripe fizetési infrastruktúra (Checkout Session + Webhook + jogosultság-kezelő) be van építve a /billing mappába. Add meg az e-mail címed a korai hozzáféréshez, teszteld a kuponkódot (TSLAUNCH25), vagy kapcsold be a helyi Pro előnézetet!",
+      emailPlaceholder: "nev@vallalat.hu",
+      couponPlaceholder: "Kuponkód (pl. TSLAUNCH25)",
+      applyCoupon: "Alkalmaz",
+      couponApplied: "25% indulási kedvezmény alkalmazva!",
+      couponInvalid: "Próbáld ezt: TSLAUNCH25, BUDAPEST2026 vagy AGENTIC50",
+      joinWaitlist: "Korai Pro hozzáférés kérése",
+      unlockDemo: "Pro feloldása most (Helyi teszt)",
+      waitlistSuccess: "Köszönjük! Felvettünk a TypeScript Academy Pro korai indulási listájára."
+    },
+    ecosystem: {
+      eyebrow: "HIVATALOS ÖKOSZISZTÉMA & KÖZÖSSÉG",
+      title: "A TypeScript, a Figma és az Ágens ökoszisztéma pillérei",
+      subtitle: "Közvetlen hivatalos források, futtatókörnyezetek, séma-validátorok, AI SDK-k és fejlesztői közösségek."
+    },
+    cert: {
+      title: "TypeScript Academy Tanúsítvány",
+      subtitle: "Töltsd le vagy nyomtasd ki a személyre szabott, trilingvális TypeScript & Agentic Engineering tanúsítványodat.",
+      namePlaceholder: "Neved a tanúsítványon",
+      generate: "Tanúsítvány letöltése (SVG)"
+    },
+    footer: {
+      tagline: "Trilingvális, interaktív TypeScript & Ágens-alapú mérnöki akadémia — magyar, angol és egyszerűsített kínai kiadásban.",
+      colLearn: "Tanulás",
+      colAgentic: "Ágens TypeScript",
+      colLaunch: "Pro & Infrastruktúra",
+      colCommunity: "Közösség",
+      rights: "MIT Licenc · TypeScript Academy · Készült Refero & Figma alapokon."
+    }
+  },
+  en: {
+    brandName: "TypeScript Academy",
+    brandTag: "HU · EN · 中文",
+    nav: {
+      curriculum: "Curriculum (54)",
+      arcade: "Arcade",
+      agentic: "Agentic Studio",
+      weather: "Weather Lab",
+      pricing: "Pro & Launch",
+      ecosystem: "Ecosystem",
+      startCta: "Start learning"
+    },
+    hero: {
+      eyebrow: "TYPESCRIPT ACADEMY · TRILINGUAL & AGENTIC-NATIVE COURSE",
+      titleLine1: "Master TypeScript",
+      titleLine2: "step by step, with agents",
+      subtitle: "54 interactive lessons, a live type & runtime step debugger, the Weather Desk `number | null` simulator, and Agentic MCP / Zod / Vercel AI engineering labs — in English, Hungarian, and Simplified Chinese.",
+      ctaPrimary: "Open Lesson 1",
+      ctaAgentic: "Explore Agentic Studio",
+      ctaPro: "Pro Preview & Plans",
+      statLessons: "Interactive lessons",
+      statGames: "Playable labs & games",
+      statLanguages: "Full languages (HU/EN/中文)",
+      statAgentic: "Agentic & MCP modules",
+      stageBadge: "LIVE EXECUTION STAGE · STEP DEBUGGER",
+      stageHint: "Try it immediately — step through strict TypeScript line by line!"
+    },
+    tracks: {
+      eyebrow: "LEARNING PATHS",
+      title: "From your first `console.log` to autonomous TypeScript agents",
+      subtitle: "54 structured lessons across 7 tracks: strict type-level programming, Zod runtime boundaries, the 6-part Weather Report capstone, LLM SDKs, and production MCP agents.",
+      allTracks: "All lessons",
+      freeOnly: "Free core",
+      proOnly: "Pro & Agentic Pro",
+      searchPlaceholder: "Search lessons (e.g., narrowing, generics, Zod, MCP, satisfies, AbortController)...",
+      completedOf: "completed",
+      openLesson: "Open lesson",
+      proLocked: "Pro preview",
+      freeBadge: "FREE",
+      proBadge: "PRO",
+      agenticBadge: "AGENTIC",
+      doneBadge: "DONE",
+      stepCount: "steps",
+      list: {
+        foundations: { name: "1. TypeScript Foundations", desc: "Primitives, inference, unions & narrowing, function overloads, interfaces, tuples, `as const`, `??`, and discriminated `Result<T, E>`." },
+        types: { name: "2. Advanced Type System", desc: "Generics `<T>`, `extends` constraints, `keyof` & indexed access, mapped & conditional (`infer`) types, utility types, template literals, and `satisfies`." },
+        systems: { name: "3. Async & Runtime Tooling", desc: "Promises & `async/await`, typed error handling, ESM & `tsconfig.json`, `noUncheckedIndexedAccess`, decorators, Node/Bun/Deno, and Zod." },
+        production: { name: "4. Production & Weather Capstone", desc: "CLI args, pnpm, `fs/promises`, JSON+Zod, typed `fetch`, Hono/Express, `Intl`, `Map`/`Set`, `never`, plus the 6-part Weather Report capstone." },
+        llm: { name: "5. AI & LLM SDKs", desc: "Anthropic TypeScript SDK, Vercel AI SDK (`generateObject` structured output), and OpenAI streaming in TypeScript." },
+        agentic: { name: "6. Agentic TypeScript Systems (NEW)", desc: "ReAct + Zod tool-calling loops, `@modelcontextprotocol/sdk` MCP servers, `AbortController` budgets, `tsc --noEmit` + Vitest self-healing loops, local RAG, and VM sandboxing." },
+        extensions: { name: "7. Industrial Pro Extensions (NEW)", desc: "End-to-end type safety (tRPC / OpenAPI), type-level state machines, and the Autonomous TS Repo Auditor capstone." }
+      }
+    },
+    workbench: {
+      eyebrow: "INTERACTIVE WORKBENCH",
+      codeTitle: "src/index.ts",
+      stateTitle: "Type & Runtime State",
+      terminalTitle: "Simulated Terminal",
+      explainTitle: "What’s happening on this step",
+      agenticNoteTitle: "Agentic Engineering Application",
+      btnStepBack: "Back",
+      btnStepNext: "Next step",
+      btnPlay: "Auto-play",
+      btnPause: "Pause",
+      btnReset: "Reset",
+      btnCopy: "Copy code",
+      copied: "Copied!",
+      btnPrevLesson: "Previous lesson",
+      btnNextLesson: "Next lesson",
+      quizTitle: "Quick Check",
+      quizCorrect: "Correct! +25 XP — lesson marked complete.",
+      quizWrong: "Not quite — review the explanation and try again!",
+      markComplete: "Mark lesson complete",
+      completedLabel: "Completed ✓",
+      proGateTitle: "TypeScript Academy Pro Module",
+      proGateDesc: "This advanced Agentic / Type-System lab is prepared for the upcoming Pro launch. Unlock it instantly with Founder Preview Mode, or join early access.",
+      proUnlockBtn: "View Pro Plans / Unlock Preview",
+      mentorTitle: "TS Agent Mentor",
+      mentorSubtitle: "Built-in deterministic guide + BYOK (OpenAI / Anthropic / Gemini / LM Studio)",
+      mentorPlaceholder: "Ask about this TypeScript lesson or request a Zod/MCP wrapper...",
+      mentorSend: "Send",
+      mentorActions: {
+        narrowing: "Explain types & narrowing here",
+        agentic: "Wrap this as an MCP + Zod tool",
+        agentsMd: "Generate an AGENTS.md rule",
+        audit: "Audit for `any` & null safety"
+      }
+    },
+    arcade: {
+      eyebrow: "INTERACTIVE ARCADE · 42+ PRACTICE SCENARIOS",
+      title: "Build TypeScript reflexes by playing, not just reading",
+      subtitle: "Think like `tsc --strict`: output prediction, line-ordering Code Builder, Type Checker Arena, live Weather Desk `number | null` simulator, and Agentic MCP & Zod labs.",
+      tabs: {
+        weather: "Weather Desk Lab",
+        builder: "Code Builder",
+        predict: "Output Predictor",
+        typecheck: "Type Checker Arena",
+        agentRouter: "Agent Router Lab",
+        mcpLab: "MCP & Zod Lab"
+      },
+      scoreLabel: "Score",
+      streakLabel: "Streak",
+      checkAnswer: "Check answer",
+      nextChallenge: "Next challenge",
+      showHint: "Show hint",
+      moveUp: "Up",
+      moveDown: "Down",
+      weather: {
+        title: "Weather Desk — Live `number | null` Simulator",
+        desc: "Zero degrees is a real reading; an offline sensor is `null`. Toggle stations, drag sliders into a cold snap, force a tie, or trigger a total outage and watch strict TypeScript handle every edge case.",
+        hill: "Hill Station",
+        park: "City Park",
+        lake: "Lake Sensor",
+        online: "Online (number)",
+        offline: "Offline (null)",
+        presetCold: "Cold snap (−7, −2, null)",
+        presetTie: "Tie (18, 18, 12)",
+        presetZero: "Zero vs Offline (0, −4, null)",
+        presetOutage: "Total outage (All null)",
+        winnerLabel: "Warmest active station",
+        noData: "No data (`null` — every sensor is offline)",
+        bugNote: "Classic JS bug: coercing `null` to `0` (or using `||` instead of `??`) makes an offline lake look warmer than −7°C on the hill and −2°C in the park. Strict `number | null` narrowing prevents that bug at compile time."
+      }
+    },
+    agenticStudio: {
+      eyebrow: "AGENTIC-NATIVE TYPESCRIPT STUDIO",
+      title: "Build reliable AI agents and MCP servers in TypeScript",
+      subtitle: "Why is TypeScript the native lingua franca of modern AI agents? Because strict types + Zod runtime schemas + the official MCP SDK validate every tool boundary before and during execution.",
+      tabPkg: "package.json",
+      tabCode: "src/index.ts",
+      tabAgents: "AGENTS.md / Prompt",
+      tabArch: "Agent Loop",
+      copySnippet: "Copy blueprint",
+      proKitNote: "Pro Blueprint Kit — Includes full Vitest integration tests, strict tsconfig.json, and CI verification harness."
+    },
+    pricing: {
+      eyebrow: "PAID LAUNCH ARCHITECTURE · PRO & TEAM",
+      title: "Free open core. Monetization-ready Pro tiers.",
+      subtitle: "49 foundational & agentic lessons and core arcade labs stay free forever. Advanced Agentic TS labs, live AI Mentor relay, verified certificates, and team analytics are wired for one-switch Stripe launch.",
+      monthly: "Monthly",
+      annual: "Annual",
+      saveBadge: "Save 35%",
+      founderSwitchLabel: "Founder Preview Mode (unlock Pro locally for testing):",
+      founderActive: "Active — All Pro modules unlocked",
+      founderInactive: "Inactive — Standard Free user view",
+      plans: {
+        free: {
+          name: "Community",
+          audience: "For solo learners & university students",
+          priceMo: "$0",
+          priceYr: "$0",
+          period: "/ forever",
+          cta: "Current Plan",
+          helper: "No card required · Full HU / EN / 中文 access",
+          features: [
+            "All 45 core TypeScript lessons + 4 Agentic foundation lessons (49 free)",
+            "Interactive Step-Through Debugger & Type Inspector",
+            "Weather Desk `number | null` Simulator & Core Arcade",
+            "Local progress tracking + JSON export/import",
+            "Full trilingual interface (English, Hungarian, Chinese)"
+          ]
+        },
+        pro: {
+          name: "Pro Builder",
+          badge: "Popular",
+          audience: "For full-stack engineers & AI agent builders",
+          priceMo: "$19",
+          priceYr: "$12",
+          period: "/ month",
+          cta: "Join Pro Launch",
+          helper: "Stripe Checkout + promo codes pre-wired in /billing",
+          features: [
+            "Everything in Community",
+            "All Pro Agentic & Type-System labs (Local RAG, VM Sandbox, tRPC/OpenAPI, State Machines, Repo Auditor)",
+            "Unlimited TS Agent Mentor (BYOK + cloud proxy ready)",
+            "Downloadable pnpm + MCP + Zod + AGENTS.md starter kits",
+            "Verified TypeScript Academy completion certificate (SVG/Print)"
+          ]
+        },
+        team: {
+          name: "Team / Academy",
+          audience: "For engineering teams & universities",
+          priceMo: "$49",
+          priceYr: "$32",
+          period: "/ seat / mo",
+          cta: "Request Team Access",
+          helper: "Min. 5 seats · Invoice billing · SSO/SAML ready",
+          features: [
+            "Everything in Pro Builder",
+            "Team leaderboard & LMS completion analytics",
+            "Custom internal TypeScript, Zod & MCP curriculum tracks",
+            "Centralized billing, seat management & Slack/Discord channel",
+            "Dedicated agentic architecture review session"
+          ]
+        }
+      },
+      compareTitle: "Feature comparison",
+      modalTitle: "TypeScript Academy Pro — Paid Launch Preview",
+      modalDesc: "Stripe Checkout, Webhook entitlement sync, and plan gating are scaffolded in /billing. Join early access, test promo codes (TSLAUNCH25), or toggle Founder Preview Mode to inspect all Pro labs right now.",
+      emailPlaceholder: "you@company.com",
+      couponPlaceholder: "Promo code (e.g. TSLAUNCH25)",
+      applyCoupon: "Apply",
+      couponApplied: "25% launch discount applied!",
+      couponInvalid: "Try TSLAUNCH25, BUDAPEST2026, or AGENTIC50",
+      joinWaitlist: "Join Pro Early Access",
+      unlockDemo: "Unlock Pro Now (Local Preview)",
+      waitlistSuccess: "You’re on the TypeScript Academy Pro early-launch list!"
+    },
+    ecosystem: {
+      eyebrow: "OFFICIAL ECOSYSTEM & COMMUNITY",
+      title: "Built on the TypeScript, Figma & Agentic ecosystem",
+      subtitle: "Direct links to official TypeScript runtimes, Zod validation, MCP & AI SDKs, design references, and developer communities."
+    },
+    cert: {
+      title: "TypeScript Academy Certificate",
+      subtitle: "Download or print your personalized trilingual TypeScript & Agentic Engineering certificate.",
+      namePlaceholder: "Your full name on the certificate",
+      generate: "Download Certificate (SVG)"
+    },
+    footer: {
+      tagline: "Trilingual, interactive TypeScript & Agentic Engineering Academy — built for English, Hungarian, and Simplified Chinese builders.",
+      colLearn: "Learn",
+      colAgentic: "Agentic TS",
+      colLaunch: "Pro & Billing",
+      colCommunity: "Community",
+      rights: "MIT License · TypeScript Academy · Crafted with Refero & Figma."
+    }
+  },
+  zh: {
+    brandName: "TypeScript Academy",
+    brandTag: "HU · EN · 中文",
+    nav: {
+      curriculum: "课程体系 (54)",
+      arcade: "互动实验室",
+      agentic: "智能体工坊",
+      weather: "气象站模拟",
+      pricing: "Pro 与商业化",
+      ecosystem: "生态资源",
+      startCta: "开始学习"
+    },
+    hero: {
+      eyebrow: "TYPESCRIPT ACADEMY · 三语互动与智能体原生 TypeScript 学院",
+      titleLine1: "掌握 TypeScript",
+      titleLine2: "逐行演练，迈向智能体工程",
+      subtitle: "54 节互动课程、内置类型与运行时单步调试器、气象站 `number | null` 传感器模拟器，以及 Agentic MCP / Zod / Vercel AI 实战模块——完整支持匈牙利语、英语与简体中文。",
+      ctaPrimary: "打开第 1 课",
+      ctaAgentic: "探索智能体工坊",
+      ctaPro: "Pro 方案与付费预览",
+      statLessons: "互动课程",
+      statGames: "实战小游戏与实验",
+      statLanguages: "完整三语 (HU/EN/中文)",
+      statAgentic: "智能体与 MCP 模块",
+      stageBadge: "实时执行舞台 · 单步调试器",
+      stageHint: "立即体验——逐行跟踪严格模式 TypeScript 代码与类型状态！"
+    },
+    tracks: {
+      eyebrow: "系统化学习路径",
+      title: "从第一行 `console.log` 到自主运行的 TypeScript 智能体",
+      subtitle: "7 大学习轨道、54 节系统课程：严格类型体操、Zod 运行时校验、6 节气象站综合项目、主流 AI SDK 与生产级 MCP 智能体。",
+      allTracks: "全部课程",
+      freeOnly: "免费核心课",
+      proOnly: "Pro 与智能体进阶",
+      searchPlaceholder: "搜索课程（如 narrowing、generics、Zod、MCP、satisfies、AbortController）...",
+      completedOf: "已完成",
+      openLesson: "打开课程",
+      proLocked: "Pro 预览",
+      freeBadge: "免费",
+      proBadge: "PRO",
+      agenticBadge: "智能体",
+      doneBadge: "已完成",
+      stepCount: "步",
+      list: {
+        foundations: { name: "1. TypeScript 基础核心", desc: "原始类型、类型推断、联合类型与收窄、函数重载、接口、元组、`as const`、`??` 与可辨识联合 `Result<T, E>`。" },
+        types: { name: "2. 高级类型系统", desc: "泛型 `<T>`、`extends` 约束、`keyof` 索引访问、映射类型、条件类型与 `infer`、内置工具类型、模板字面量与 `satisfies`。" },
+        systems: { name: "3. 异步与运行时工程", desc: "Promise 与 `async/await`、类型安全错误处理、ESM 与 `tsconfig.json`、`noUncheckedIndexedAccess`、装饰器、Node/Bun/Deno 与 Zod。" },
+        production: { name: "4. 工程实战与气象站项目", desc: "CLI、pnpm、`fs/promises`、JSON+Zod、类型安全 `fetch`、Hono/Express、`Intl`、`Map`/`Set`、`never` 与 6 节气象站综合项目。" },
+        llm: { name: "5. AI 与大语言模型 SDK", desc: "Anthropic TypeScript SDK、Vercel AI SDK（`generateObject` 结构化输出）与 OpenAI 流式输出。" },
+        agentic: { name: "6. 智能体 TypeScript 系统（新增）", desc: "ReAct + Zod 工具循环、`@modelcontextprotocol/sdk` MCP 服务器、`AbortController` 预算控制、`tsc --noEmit`+Vitest 自修复闭环、本地 RAG 与 VM 沙箱。" },
+        extensions: { name: "7. 工业级 Pro 扩展（新增）", desc: "端到端类型安全（tRPC / OpenAPI）、类型级状态机，以及自主 TS 仓库审计智能体终极综合项目。" }
+      }
+    },
+    workbench: {
+      eyebrow: "互动代码工作台",
+      codeTitle: "src/index.ts",
+      stateTitle: "类型与运行时状态",
+      terminalTitle: "模拟终端输出",
+      explainTitle: "当前步骤解析",
+      agenticNoteTitle: "智能体工程应用场景",
+      btnStepBack: "上一步",
+      btnStepNext: "下一步",
+      btnPlay: "自动播放",
+      btnPause: "暂停",
+      btnReset: "重置",
+      btnCopy: "复制代码",
+      copied: "已复制！",
+      btnPrevLesson: "上一课",
+      btnNextLesson: "下一课",
+      quizTitle: "随堂快速检测",
+      quizCorrect: "回答正确！+25 XP — 本课已标记完成。",
+      quizWrong: "还差一点——看看解析再试一次！",
+      markComplete: "标记本课已完成",
+      completedLabel: "已完成 ✓",
+      proGateTitle: "TypeScript Academy Pro 进阶模块",
+      proGateDesc: "本进阶智能体 / 类型系统实验已为即将上线的 Pro 付费版做好准备。你可以开启创始人预览模式立即体验，或加入早鸟名单。",
+      proUnlockBtn: "查看 Pro 方案 / 解锁预览",
+      mentorTitle: "TS 智能体导师",
+      mentorSubtitle: "内置离线解析 + BYOK（支持 OpenAI / Anthropic / Gemini / LM Studio）",
+      mentorPlaceholder: "询问本课 TypeScript 类型或生成 Zod/MCP 封装...",
+      mentorSend: "发送",
+      mentorActions: {
+        narrowing: "解释本课类型与收窄逻辑",
+        agentic: "封装为 MCP + Zod 工具",
+        agentsMd: "生成 AGENTS.md 规范",
+        audit: "检查 `any` 与空值安全风险"
+      }
+    },
+    arcade: {
+      eyebrow: "互动游戏实验场 · 42+ 实战题库",
+      title: "在实战游戏中练就 `tsc --strict` 编译器直觉",
+      subtitle: "涵盖输出预测、代码重排 Code Builder、类型检查竞技场、实时气象站 `number | null` 模拟器与智能体 MCP/Zod 实验。",
+      tabs: {
+        weather: "气象站模拟",
+        builder: "代码构建器",
+        predict: "输出预测",
+        typecheck: "类型检查竞技场",
+        agentRouter: "智能体路由",
+        mcpLab: "MCP 与 Zod 实验"
+      },
+      scoreLabel: "得分",
+      streakLabel: "连胜",
+      checkAnswer: "检查答案",
+      nextChallenge: "下一题",
+      showHint: "查看提示",
+      moveUp: "上移",
+      moveDown: "下移",
+      weather: {
+        title: "Weather Desk — `number | null` 实时传感器模拟器",
+        desc: "0°C 是真实温度，而离线传感器是 `null`！切换站点开关、拖动滑块制造寒潮、平局或全部离线，观察严格 TypeScript 代码实时处理边界条件。",
+        hill: "山顶站 (Hill)",
+        park: "公园站 (Park)",
+        lake: "湖畔站 (Lake)",
+        online: "在线 (number)",
+        offline: "离线 (null)",
+        presetCold: "寒潮 (−7, −2, null)",
+        presetTie: "平局 (18, 18, 12)",
+        presetZero: "零度对比离线 (0, −4, null)",
+        presetOutage: "全部中断 (全 null)",
+        winnerLabel: "最温暖的在线站点",
+        noData: "无数据（`null` — 所有传感器均已离线）",
+        bugNote: "经典 JS 缺陷：若误将 `null` 转为 `0` 或滥用 `||` 而非 `??`，在 −7°C 和 −2°C 的寒潮中离线湖畔站竟会变成“最暖地点”！严格 `number | null` 收窄可在编译期杜绝此类漏洞。"
+      }
+    },
+    agenticStudio: {
+      eyebrow: "智能体原生 TYPESCRIPT 工坊",
+      title: "用 TypeScript 构建高可靠 AI 智能体与 MCP 服务器",
+      subtitle: "为什么 TypeScript 是现代 AI 智能体的通用工程语言？因为严格类型 + Zod 运行时 Schema + 官方 MCP SDK 能在编译期与运行期双重守护每一次工具调用。",
+      tabPkg: "package.json",
+      tabCode: "src/index.ts",
+      tabAgents: "AGENTS.md / 提示词",
+      tabArch: "智能体闭环",
+      copySnippet: "复制工程模板",
+      proKitNote: "Pro 工程套件 — 包含完整 Vitest 集成测试、严格 tsconfig.json 与 CI 校验脚本。"
+    },
+    pricing: {
+      eyebrow: "付费商业化架构就绪 · PRO 与团队版",
+      title: "免费开源核心，随时一键开启 Pro 付费扩展",
+      subtitle: "49 节核心与智能体基础课程及实验室永久免费。进阶智能体实验、AI 导师云代理、认证证书与团队分析已内置 Stripe 付费架构。",
+      monthly: "按月付费",
+      annual: "按年付费",
+      saveBadge: "省 35%",
+      founderSwitchLabel: "创始人预览模式（本地解锁全部 Pro 功能）：",
+      founderActive: "已开启 — 全部 Pro 模块可用",
+      founderInactive: "未开启 — 普通免费用户视图",
+      plans: {
+        free: {
+          name: "Community 社区版",
+          audience: "适合个人学习者与高校学生",
+          priceMo: "¥0",
+          priceYr: "¥0",
+          period: "/ 永久免费",
+          cta: "当前方案",
+          helper: "无需绑定银行卡 · 完整三语支持",
+          features: [
+            "全部 45 节核心 TypeScript 课程 + 4 节智能体基础课（49 节免费）",
+            "互动单步调试器与类型/运行时状态可视化",
+            "气象站 `number | null` 模拟器与核心游戏场",
+            "本地学习进度保存 + JSON 导出/导入",
+            "完整匈牙利语 / 英语 / 简体中文界面"
+          ]
+        },
+        pro: {
+          name: "Pro Builder 专业版",
+          badge: "推荐",
+          audience: "适合全栈工程师与 AI 智能体开发者",
+          priceMo: "¥139",
+          priceYr: "¥89",
+          period: "/ 月",
+          cta: "加入 Pro 首发",
+          helper: "/billing 目录已预置 Stripe Checkout 与优惠码逻辑",
+          features: [
+            "包含社区版全部功能",
+            "解锁全部 Pro 智能体与类型系统实验（本地 RAG、VM 沙箱、tRPC/OpenAPI、状态机、审计智能体）",
+            "无限次 TS 智能体导师（支持 BYOK 与云中继）",
+            "可下载 pnpm + MCP + Zod + AGENTS.md 启动套件",
+            "可验证 TypeScript Academy 三语结业证书（SVG/打印）"
+          ]
+        },
+        team: {
+          name: "Team / Academy 团队版",
+          audience: "适合研发团队、高校与技术学院",
+          priceMo: "¥359",
+          priceYr: "¥239",
+          period: "/ 席位 / 月",
+          cta: "申请团队试用",
+          helper: "5 席位起 · 企业发票 · 支持 SSO/SAML 扩展",
+          features: [
+            "包含 Pro Builder 全部功能",
+            "团队排行榜与 LMS 学习进度分析",
+            "定制企业内部 TypeScript、Zod 与 MCP 培训模块",
+            "统一账单、席位管理与专属技术频道",
+            "专属智能体架构评审咨询"
+          ]
+        }
+      },
+      compareTitle: "方案功能对比",
+      modalTitle: "TypeScript Academy Pro — 付费上线预览",
+      modalDesc: "Stripe Checkout、Webhook 权益同步与套餐权限控制已部署在 /billing 目录中。你可以加入早鸟名单、测试优惠码（TSLAUNCH25），或直接开启本地 Pro 预览。",
+      emailPlaceholder: "you@company.com",
+      couponPlaceholder: "优惠码（如 TSLAUNCH25）",
+      applyCoupon: "验证",
+      couponApplied: "已应用 25% 首发折扣！",
+      couponInvalid: "请尝试输入 TSLAUNCH25、BUDAPEST2026 或 AGENTIC50",
+      joinWaitlist: "加入 Pro 早鸟名单",
+      unlockDemo: "立即本地解锁 Pro 体验",
+      waitlistSuccess: "感谢！你已成功加入 TypeScript Academy Pro 首发早鸟名单。"
+    },
+    ecosystem: {
+      eyebrow: "官方生态与开发者社区",
+      title: "扎根 TypeScript、Figma 与智能体技术生态",
+      subtitle: "直达官方运行时、Zod 校验库、MCP 与 AI SDK、设计系统及全球 TypeScript 社区。"
+    },
+    cert: {
+      title: "TypeScript Academy 结业证书",
+      subtitle: "生成并下载你的个性化三语 TypeScript 与智能体工程结业证书。",
+      namePlaceholder: "输入证书上的姓名",
+      generate: "下载证书 (SVG)"
+    },
+    footer: {
+      tagline: "三语互动 TypeScript 与智能体工程学院，服务匈牙利语、英语与简体中文开发者。",
+      colLearn: "课程学习",
+      colAgentic: "智能体 TS",
+      colLaunch: "Pro 与商业化",
+      colCommunity: "社区链接",
+      rights: "MIT 开源协议 · TypeScript Academy · 基于 Refero 与 Figma 打造。"
+    }
+  }
+};
